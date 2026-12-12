@@ -9,6 +9,6 @@
   "author": "vannvan <adowrww@gmail.com> (https://github.com/vannvan)",
   "license": "MIT",
   "devDependencies": {
-    "mongodb": "^3.3.4"
+    "mongodb": "^7.9.0"
   }
 }
